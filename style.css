@@ -443,9 +443,9 @@ section {
 .image-card {
   position: relative;
 
-  width: 380px;
+  width: 330px;
 
-  height: 480px;
+  height: 470px;
 
   padding: 15px;
 
@@ -453,7 +453,7 @@ section {
 
   border-radius: 40px;
 
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
 
   backdrop-filter: blur(20px);
 
@@ -467,7 +467,7 @@ section {
 
   position: absolute;
 
-  inset: -3px;
+  inset: -2px;
 
   border-radius: 42px;
 
@@ -1039,19 +1039,19 @@ section {
 
 
 .progress-bar.html.show{
-  width:40%;
+  width:65%;
 }
 
 .progress-bar.css.show{
-  width:20%;
+  width:55%;
 }
 
 .progress-bar.javascript.show{
-  width:5%;
+  width:35%;
 }
 
 .progress-bar.github.show{
-  width:10%;
+  width:50%;
 }
 
 
